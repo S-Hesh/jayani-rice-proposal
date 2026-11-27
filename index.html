@@ -290,6 +290,20 @@ section{position:relative}
 .pk.rec .toggle{color:var(--gold-light)}
 .pk.rec .once{border-color:rgba(255,255,255,.18)}
 .badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--gold-grad);color:var(--maroon-900);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:8px 18px;border-radius:999px;white-space:nowrap;box-shadow:0 10px 24px -10px rgba(168,120,28,.9)}
+.xtra{display:flex;gap:10px;align-items:flex-start;font-size:12.8px;line-height:1.5;color:var(--ink);background:linear-gradient(135deg,#fff6dc,#fbe7b0);border:1px solid rgba(168,120,28,.35);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.xtra .xi{flex:none;width:22px;height:22px;border-radius:50%;background:var(--maroon);color:var(--gold-light);display:grid;place-items:center;font-weight:700;font-size:14px;line-height:1}
+.pk.rec .xtra{background:rgba(245,217,138,.12);border-color:rgba(245,217,138,.4);color:#fff}
+.pk.rec .xtra .xi{background:var(--gold-light);color:var(--maroon-900)}
+.special{margin:34px auto 0;max-width:900px;display:flex;gap:22px;align-items:center;padding:24px 28px;border-radius:22px;background:linear-gradient(135deg,var(--maroon-800),var(--maroon-950));color:#fff;box-shadow:var(--shadow)}
+.special .plats{display:flex;gap:8px;flex:none}
+.special .plats span{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(245,217,138,.3)}
+.special .plats svg{width:22px;height:22px;color:var(--gold-light)}
+.special b.t{display:block;font-family:"Playfair Display",serif;font-size:21px;color:var(--gold-light);margin-bottom:2px}
+.special p{font-size:14.5px;color:rgba(255,255,255,.82);line-height:1.55}
+.special .amt{flex:none;text-align:center;padding-left:22px;border-left:1px solid rgba(245,217,138,.25)}
+.special .amt b{display:block;font-family:"Playfair Display",serif;font-size:30px;line-height:1;color:#fff}
+.special .amt small{font-size:12px;color:rgba(255,255,255,.7)}
+@media (max-width:720px){.special{flex-direction:column;text-align:center;padding:22px 18px}.special .amt{border-left:0;padding-left:0;border-top:1px solid rgba(245,217,138,.25);padding-top:14px;width:100%}}
 .pk-note{margin-top:26px;text-align:center;font-size:13.5px;color:var(--muted)}
 
 .cmp-wrap{margin-top:70px}
@@ -650,6 +664,11 @@ footer a{text-decoration:underline;text-underline-offset:3px}
     </div>
 
     <div class="pk-grid" id="pkGrid"></div>
+    <div class="special rv">
+      <div class="plats"><span title="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.5 2.5 2.5 4.5 5 4.8"/></svg></span><span title="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z" fill="currentColor"/></svg></span></div>
+      <div style="flex:1"><b class="t">Special note: more platforms</b><p>Every package covers Facebook, Instagram &amp; WhatsApp. If you need more — like <b style="color:#fff">TikTok</b> or <b style="color:#fff">YouTube</b> — we can add them to any package. The content for each one is planned together with you, as per your need.</p></div>
+      <div class="amt"><b>+10,000</b><small>LKR per extra platform</small></div>
+    </div>
     <p class="pk-note rv">Prices are our service fee only. Ad money (paid to Meta) and printing are paid separately.</p>
 
     <div class="cmp-wrap rv">
@@ -668,9 +687,10 @@ footer a{text-decoration:underline;text-underline-offset:3px}
             <tr><td>Customer enquiry tracking</td><td>Basic</td><td class="hl">✓</td><td>Advanced</td></tr>
             <tr><td>Google Business Profile</td><td class="n">—</td><td class="hl n">—</td><td class="y">✓</td></tr>
             <tr><td>Product photo session</td><td class="n">—</td><td class="hl n">—</td><td>Basic session</td></tr>
+            <tr><td>Extra platform (TikTok, YouTube…)</td><td>+10,000 each</td><td class="hl">+10,000 each</td><td>+10,000 each</td></tr>
             <tr><td>Report</td><td>Basic</td><td class="hl">Monthly</td><td>Final + January plan</td></tr>
           </tbody>
-          <tfoot><tr><td>Price (LKR)</td><td>35,000</td><td class="hl">65,000</td><td>95,000</td></tr></tfoot>
+          <tfoot><tr><td>Price (LKR)</td><td>35,000</td><td class="hl">50,000</td><td>95,000</td></tr></tfoot>
         </table>
       </div>
     </div>
@@ -679,7 +699,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
       <div class="ad rv"><span class="k">Add-on</span><b>New logo &amp; brand kit</b><p>The gold crest, colours and fonts — ready for bags, boards and posts.</p><div class="pr">LKR 4,000 <small>one-time</small></div></div>
       <div class="ad rv d1"><span class="k">Add-on</span><b>Blue tick setup</b><p>We help you get the verified badge on Facebook &amp; Instagram.</p><div class="pr">LKR 3,000 <small>+ Meta fee</small></div></div>
       <div class="ad rv d2"><span class="k">Add-on</span><b>Bag redesign &amp; print help</b><p>Full bag design in your chosen step, with printer support.</p><div class="pr">Ask us <small>fair quote</small></div></div>
-      <div class="ad soon rv d3"><span class="k">Coming next</span><b>Website &amp; POS system</b><p>A fast, custom website (not WordPress) and a simple billing system. TikTok too.</p><div class="pr">Let’s plan <small>together</small></div></div>
+      <div class="ad soon rv d3"><span class="k">Coming next</span><b>Website &amp; POS system</b><p>A fast, custom website (not WordPress) and a simple billing system.</p><div class="pr">Let’s plan <small>together</small></div></div>
     </div>
   </div>
 </section>
@@ -754,7 +774,7 @@ const PACKS = [
    for:"For a small budget. Get Jayani online with a clean, simple start.",
    inc:["Basic market & competitor research","Basic brand positioning","Facebook & Instagram page setup","WhatsApp Business setup","8 social media designs","2 short reels (using your videos)","Caption writing","Basic content calendar","Launch announcement","Basic results report"],
    no:"Website, ad money, pro photography, logo design and big video work."},
-  {tier:"Package B · Recommended", name:"Brand Launch", price:"65,000", rec:true,
+  {tier:"Package B · Recommended", name:"Brand Launch", price:"50,000", rec:true,
    for:"Best value. A full launch that brings real customers to your WhatsApp.",
    inc:["Market & competitor research","Customer groups & positioning","Campaign strategy + 30-day plan","Facebook & Instagram business setup","WhatsApp Business + product catalogue","12 social media designs","4 short reels","12–16 stories","Product content planning","Captions in Sinhala & English","Facebook (Meta) ads setup & management","Launch countdown campaign","Basic customer enquiry tracking","Monthly results report"],
    no:"Website, ad money, pro photography, printing and paid influencers."},
@@ -775,6 +795,7 @@ document.getElementById('pkGrid').innerHTML = PACKS.map((p,i)=>`
     <div class="once">One-time · December pre-launch campaign</div>
     <ul>${p.inc.map((x,j)=>`<li class="${j>=SHOW?'more':''}">${tick}<span>${x}</span></li>`).join('')}</ul>
     ${p.inc.length>SHOW?`<button class="toggle" data-n="${p.inc.length-SHOW}">+ Show ${p.inc.length-SHOW} more</button>`:''}
+    <div class="xtra"><span class="xi">+</span><span><b>Need TikTok or YouTube too?</b> Add any other platform for <b>LKR 10,000 each</b>. Content for it is planned with you, as per your need.</span></div>
     <div class="no"><b>Not included:</b> ${p.no}</div>
     <a class="btn ${p.rec?'btn-gold':'btn-line'}" data-wa="Hello! I'd like the ${p.name} package (LKR ${p.price}) for Jayani Rice.">Choose ${p.name.split(' ')[0]==='Complete'?'Complete':p.name}</a>
   </article>`).join('');
